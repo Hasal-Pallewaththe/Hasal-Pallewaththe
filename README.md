@@ -22,6 +22,6 @@ data-driven solutions for modern energy and cyber-physical networks.
 - Bachelor's with **First-Class Honors** | **Merit Award** recipient
 
 🌱 Always exploring new ideas at the intersection of intelligent control, 
-   deep learning, and sustainable energy.
+   deep learning, and energy.
 
 📫 Feel free to connect or collaborate!
